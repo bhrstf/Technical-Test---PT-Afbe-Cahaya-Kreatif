@@ -1,4 +1,4 @@
-# 🚀 Tugas Seleksi Calon Web Developer - PT Afbe Cahaya Kreatif
+# 🚀 Technical Test Web Developer - PT Afbe Cahaya Kreatif
 
 Repository ini berisi hasil pengerjaan tugas simulasi alur kerja Web Developer di Afbenesia untuk proyek landing page internal **"Batch 05: Kelas Kilat Digital Marketing"**.
 
